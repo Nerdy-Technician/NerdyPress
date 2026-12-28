@@ -18,6 +18,10 @@
   <img alt="Status" src="https://img.shields.io/badge/status-building_the_good_stuff-c90000" />
 </p>
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 NerdyPress is a visual generator for VitePress projects. Pick the theme, logos, fonts, navigation, social links, footer, homepage buttons, feature cards, plugins, and documentation pages, then download a ready-to-run VitePress site with GitHub Pages deployment included.
 
 ## Highlights
