@@ -10,10 +10,10 @@
   },
   "devDependencies": {
     "typescript": "~7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "jszip": "^3.10.2",
-    "simple-icons": "^16.41.0"
+    "simple-icons": "^16.42.0"
   }
 }
